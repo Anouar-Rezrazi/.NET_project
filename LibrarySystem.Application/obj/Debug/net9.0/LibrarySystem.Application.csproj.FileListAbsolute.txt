@@ -1,0 +1,15 @@
+C:\Users\Anouar\Desktop\DotPr\LibrarySystem.Application\bin\Debug\net9.0\LibrarySystem.Application.deps.json
+C:\Users\Anouar\Desktop\DotPr\LibrarySystem.Application\bin\Debug\net9.0\LibrarySystem.Application.dll
+C:\Users\Anouar\Desktop\DotPr\LibrarySystem.Application\bin\Debug\net9.0\LibrarySystem.Application.pdb
+C:\Users\Anouar\Desktop\DotPr\LibrarySystem.Application\bin\Debug\net9.0\LibrarySystem.Domain.dll
+C:\Users\Anouar\Desktop\DotPr\LibrarySystem.Application\bin\Debug\net9.0\LibrarySystem.Domain.pdb
+C:\Users\Anouar\Desktop\DotPr\LibrarySystem.Application\obj\Debug\net9.0\LibrarySystem.Application.csproj.AssemblyReference.cache
+C:\Users\Anouar\Desktop\DotPr\LibrarySystem.Application\obj\Debug\net9.0\LibrarySystem.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Anouar\Desktop\DotPr\LibrarySystem.Application\obj\Debug\net9.0\LibrarySystem.Application.AssemblyInfoInputs.cache
+C:\Users\Anouar\Desktop\DotPr\LibrarySystem.Application\obj\Debug\net9.0\LibrarySystem.Application.AssemblyInfo.cs
+C:\Users\Anouar\Desktop\DotPr\LibrarySystem.Application\obj\Debug\net9.0\LibrarySystem.Application.csproj.CoreCompileInputs.cache
+C:\Users\Anouar\Desktop\DotPr\LibrarySystem.Application\obj\Debug\net9.0\LibraryS.9CD5FC63.Up2Date
+C:\Users\Anouar\Desktop\DotPr\LibrarySystem.Application\obj\Debug\net9.0\LibrarySystem.Application.dll
+C:\Users\Anouar\Desktop\DotPr\LibrarySystem.Application\obj\Debug\net9.0\refint\LibrarySystem.Application.dll
+C:\Users\Anouar\Desktop\DotPr\LibrarySystem.Application\obj\Debug\net9.0\LibrarySystem.Application.pdb
+C:\Users\Anouar\Desktop\DotPr\LibrarySystem.Application\obj\Debug\net9.0\ref\LibrarySystem.Application.dll

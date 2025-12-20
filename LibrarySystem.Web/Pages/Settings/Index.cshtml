@@ -1,0 +1,192 @@
+@page
+@model LibrarySystem.Web.Pages.Settings.IndexModel
+@{
+    ViewData["Title"] = "Settings";
+    ViewData["ActivePage"] = "Settings";
+}
+
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <div>
+        <h2 class="mb-1"><i class="bi bi-gear-fill me-2 text-primary"></i>Settings</h2>
+        <p class="text-muted mb-0">Configure your application preferences</p>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-lg-8">
+        <!-- Notifications Settings -->
+        <div class="card shadow-sm border-0 mb-4">
+            <div class="card-header bg-white">
+                <h5 class="mb-0"><i class="bi bi-bell me-2"></i>Notifications</h5>
+            </div>
+            <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center py-3 border-bottom">
+                    <div>
+                        <h6 class="mb-1">Email Notifications</h6>
+                        <small class="text-muted">Receive email updates about your account activity</small>
+                    </div>
+                    <div class="form-check form-switch">
+                        <input class="form-check-input" type="checkbox" checked disabled style="width: 45px; height: 22px;">
+                    </div>
+                </div>
+                <div class="d-flex justify-content-between align-items-center py-3 border-bottom">
+                    <div>
+                        <h6 class="mb-1">Due Date Reminders</h6>
+                        <small class="text-muted">Get notified when a book's return date is approaching</small>
+                    </div>
+                    <div class="form-check form-switch">
+                        <input class="form-check-input" type="checkbox" checked disabled style="width: 45px; height: 22px;">
+                    </div>
+                </div>
+                <div class="d-flex justify-content-between align-items-center py-3">
+                    <div>
+                        <h6 class="mb-1">New Book Alerts</h6>
+                        <small class="text-muted">Be notified when new books matching your interests are added</small>
+                    </div>
+                    <div class="form-check form-switch">
+                        <input class="form-check-input" type="checkbox" disabled style="width: 45px; height: 22px;">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Privacy Settings -->
+        <div class="card shadow-sm border-0 mb-4">
+            <div class="card-header bg-white">
+                <h5 class="mb-0"><i class="bi bi-shield-lock me-2"></i>Privacy & Security</h5>
+            </div>
+            <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center py-3 border-bottom">
+                    <div>
+                        <h6 class="mb-1">Two-Factor Authentication</h6>
+                        <small class="text-muted">Add an extra layer of security to your account</small>
+                    </div>
+                    <button class="btn btn-outline-primary btn-sm" disabled>Enable</button>
+                </div>
+                <div class="d-flex justify-content-between align-items-center py-3 border-bottom">
+                    <div>
+                        <h6 class="mb-1">Change Password</h6>
+                        <small class="text-muted">Update your password regularly for security</small>
+                    </div>
+                    <button class="btn btn-outline-primary btn-sm" disabled>Change</button>
+                </div>
+                <div class="d-flex justify-content-between align-items-center py-3">
+                    <div>
+                        <h6 class="mb-1">Profile Visibility</h6>
+                        <small class="text-muted">Control who can see your reading activity</small>
+                    </div>
+                    <select class="form-select form-select-sm" style="width: auto;" disabled>
+                        <option selected>Private</option>
+                        <option>Friends Only</option>
+                        <option>Public</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        <!-- Preferences Settings -->
+        <div class="card shadow-sm border-0 mb-4">
+            <div class="card-header bg-white">
+                <h5 class="mb-0"><i class="bi bi-sliders me-2"></i>Preferences</h5>
+            </div>
+            <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center py-3 border-bottom">
+                    <div>
+                        <h6 class="mb-1">Language</h6>
+                        <small class="text-muted">Choose your preferred language</small>
+                    </div>
+                    <select class="form-select form-select-sm" style="width: auto;" disabled>
+                        <option selected>English (US)</option>
+                        <option>Spanish</option>
+                        <option>French</option>
+                        <option>German</option>
+                    </select>
+                </div>
+                <div class="d-flex justify-content-between align-items-center py-3 border-bottom">
+                    <div>
+                        <h6 class="mb-1">Currency</h6>
+                        <small class="text-muted">Set your preferred currency for prices</small>
+                    </div>
+                    <select class="form-select form-select-sm" style="width: auto;" disabled>
+                        <option selected>USD ($)</option>
+                        <option>EUR (€)</option>
+                        <option>GBP (£)</option>
+                    </select>
+                </div>
+                <div class="d-flex justify-content-between align-items-center py-3">
+                    <div>
+                        <h6 class="mb-1">Time Zone</h6>
+                        <small class="text-muted">Set your local time zone for due dates</small>
+                    </div>
+                    <select class="form-select form-select-sm" style="width: auto;" disabled>
+                        <option selected>UTC-5 (Eastern)</option>
+                        <option>UTC-8 (Pacific)</option>
+                        <option>UTC+0 (London)</option>
+                        <option>UTC+1 (Paris)</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        <!-- Data & Storage -->
+        <div class="card shadow-sm border-0 mb-4">
+            <div class="card-header bg-white">
+                <h5 class="mb-0"><i class="bi bi-database me-2"></i>Data & Storage</h5>
+            </div>
+            <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center py-3 border-bottom">
+                    <div>
+                        <h6 class="mb-1">Export Reading History</h6>
+                        <small class="text-muted">Download a copy of your reading history</small>
+                    </div>
+                    <button class="btn btn-outline-primary btn-sm" disabled>
+                        <i class="bi bi-download me-1"></i>Export
+                    </button>
+                </div>
+                <div class="d-flex justify-content-between align-items-center py-3">
+                    <div>
+                        <h6 class="mb-1">Clear Cache</h6>
+                        <small class="text-muted">Clear locally stored data and preferences</small>
+                    </div>
+                    <button class="btn btn-outline-danger btn-sm" disabled>
+                        <i class="bi bi-trash me-1"></i>Clear
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sidebar Info -->
+    <div class="col-lg-4">
+        <div class="card shadow-sm border-0 bg-light">
+            <div class="card-body">
+                <div class="text-center mb-3">
+                    <i class="bi bi-info-circle display-4 text-primary"></i>
+                </div>
+                <h5 class="text-center">Settings Information</h5>
+                <p class="text-muted small text-center">
+                    Most settings on this page are placeholders for demonstration purposes. 
+                    In a production environment, these would be fully functional.
+                </p>
+                <hr>
+                <h6><i class="bi bi-envelope me-2"></i>Need Help?</h6>
+                <p class="text-muted small mb-3">Contact our support team for assistance with your account.</p>
+                <button class="btn btn-primary w-100" disabled>
+                    <i class="bi bi-chat-dots me-2"></i>Contact Support
+                </button>
+            </div>
+        </div>
+
+        <div class="card shadow-sm border-0 mt-3 border-danger">
+            <div class="card-header bg-white text-danger">
+                <h5 class="mb-0"><i class="bi bi-exclamation-triangle me-2"></i>Danger Zone</h5>
+            </div>
+            <div class="card-body">
+                <p class="text-muted small">Once you delete your account, there is no going back. Please be certain.</p>
+                <button class="btn btn-outline-danger w-100" disabled>
+                    <i class="bi bi-trash me-2"></i>Delete Account
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
