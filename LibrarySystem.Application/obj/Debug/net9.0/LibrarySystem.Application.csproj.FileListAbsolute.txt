@@ -13,3 +13,4 @@ C:\Users\Anouar\Desktop\DotPr\LibrarySystem.Application\obj\Debug\net9.0\Library
 C:\Users\Anouar\Desktop\DotPr\LibrarySystem.Application\obj\Debug\net9.0\refint\LibrarySystem.Application.dll
 C:\Users\Anouar\Desktop\DotPr\LibrarySystem.Application\obj\Debug\net9.0\LibrarySystem.Application.pdb
 C:\Users\Anouar\Desktop\DotPr\LibrarySystem.Application\obj\Debug\net9.0\ref\LibrarySystem.Application.dll
+C:\Users\Anouar\Desktop\DotPr\LibrarySystem.Application\obj\Debug\net9.0\LibrarySystem.Application.sourcelink.json

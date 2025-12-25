@@ -17,3 +17,4 @@ C:\Users\Anouar\Desktop\DotPr\LibrarySystem.Infrastructure\obj\Debug\net9.0\refi
 C:\Users\Anouar\Desktop\DotPr\LibrarySystem.Infrastructure\obj\Debug\net9.0\LibrarySystem.Infrastructure.pdb
 C:\Users\Anouar\Desktop\DotPr\LibrarySystem.Infrastructure\obj\Debug\net9.0\LibrarySystem.Infrastructure.genruntimeconfig.cache
 C:\Users\Anouar\Desktop\DotPr\LibrarySystem.Infrastructure\obj\Debug\net9.0\ref\LibrarySystem.Infrastructure.dll
+C:\Users\Anouar\Desktop\DotPr\LibrarySystem.Infrastructure\obj\Debug\net9.0\LibrarySystem.Infrastructure.sourcelink.json

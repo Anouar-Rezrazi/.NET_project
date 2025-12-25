@@ -230,3 +230,4 @@ C:\Users\Anouar\Desktop\DotPr\LibrarySystem.Web\obj\Debug\net9.0\refint\LibraryS
 C:\Users\Anouar\Desktop\DotPr\LibrarySystem.Web\obj\Debug\net9.0\LibrarySystem.Web.pdb
 C:\Users\Anouar\Desktop\DotPr\LibrarySystem.Web\obj\Debug\net9.0\LibrarySystem.Web.genruntimeconfig.cache
 C:\Users\Anouar\Desktop\DotPr\LibrarySystem.Web\obj\Debug\net9.0\ref\LibrarySystem.Web.dll
+C:\Users\Anouar\Desktop\DotPr\LibrarySystem.Web\obj\Debug\net9.0\LibrarySystem.Web.sourcelink.json
